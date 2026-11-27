@@ -1,0 +1,17 @@
+@media only screen and (max-width: 460px) {
+  .news-item {
+    display: block;
+    padding: 0;
+
+    .news-img {
+      img {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+      }
+    }
+
+    .news-content {
+      padding: 15px 12px;
+    }
+  }
+}

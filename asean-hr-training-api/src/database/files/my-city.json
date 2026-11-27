@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "provinceCode": 10,
+        "provinceName": "Pulau Pinang",
+        "GeographyId": 1
+    },
+    {
+        "id": 2,
+        "provinceCode": 11,
+        "provinceName": "Kedah",
+        "GeographyId": 1
+    },
+    {
+        "id": 3,
+        "provinceCode": 12,
+        "provinceName": "Perlis",
+        "GeographyId": 1
+    },
+    {
+        "id": 4,
+        "provinceCode": 13,
+        "provinceName": "Sabah",
+        "GeographyId": 2
+    },
+    {
+        "id": 5,
+        "provinceCode": 14,
+        "provinceName": "Johor",
+        "GeographyId": 1
+    },
+    {
+        "id": 6,
+        "provinceCode": 15,
+        "provinceName": "Sarawak",
+        "GeographyId": 2
+    },
+    {
+        "id": 7,
+        "provinceCode": 16,
+        "provinceName": "Perak",
+        "GeographyId": 1
+    },
+    {
+        "id": 8,
+        "provinceCode": 17,
+        "provinceName": "Pahang",
+        "GeographyId": 1
+    },
+    {
+        "id": 9,
+        "provinceCode": 18,
+        "provinceName": "Selangor",
+        "GeographyId": 1
+    },
+    {
+        "id": 10,
+        "provinceCode": 19,
+        "provinceName": "Terengganu",
+        "GeographyId": 1
+    },
+    {
+        "id": 11,
+        "provinceCode": 20,
+        "provinceName": "Kelantan",
+        "GeographyId": 1
+    },
+    {
+        "id": 12,
+        "provinceCode": 21,
+        "provinceName": "Federal Territory of Kuala Lumpur",
+        "GeographyId": 1
+    },
+    {
+        "id": 13,
+        "provinceCode": 22,
+        "provinceName": "Melaka",
+        "GeographyId": 1
+    },
+    {
+        "id": 14,
+        "provinceCode": 23,
+        "provinceName": "Federal Territory of Labuan",
+        "GeographyId": 2
+    },
+    {
+        "id": 15,
+        "provinceCode": 24,
+        "provinceName": "Federal Territory of Putrajaya",
+        "GeographyId": 1
+    },
+    {
+        "id": 16,
+        "provinceCode": 25,
+        "provinceName": "Negeri Sembilan",
+        "GeographyId": 1
+    }
+]

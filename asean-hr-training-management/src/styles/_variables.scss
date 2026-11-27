@@ -1,0 +1,49 @@
+// Color variables
+$foreground-rgba: 0, 0, 0;
+$background-start-rgba: 214, 219, 220;
+$background-end-rgba: 255, 255, 255;
+$bg-light-rgba: rgba(244, 245, 250, 1);
+$bg-hover-rgba: rgba(182, 0, 5, 1);
+
+// Text and font settings
+$text-font-thin: var(--font-poppins-thin);
+$text-font-extralight: var(--font-poppins-extralight);
+$text-font-light: var(--font-poppins-light);
+$text-font-regular: var(--font-poppins-regular);
+$text-font-medium: var(--font-poppins-medium);
+$text-font-semibold: var(--font-poppins-semibold);
+$text-font-bold: var(--font-poppins-bold);
+$text-font-extrabold: var(--font-poppins-extrabold);
+$text-font-black: var(--font-poppins-black);
+$font-rgba: rgba(33, 47, 63, 0.9);
+$font-hover-rgba: rgba(255, 255, 255, 0.9);
+$font-item-rgba: rgba(51, 51, 51, 1);
+$font-placeholder-rgba: rgba(149, 149, 149, 1);
+$font-footer-rgba: rgba(156, 163, 175, 1);
+
+$text-sizes: (
+  xl: 20px,
+  lg: 18px,
+  base: 16px,
+  sm: 14px,
+  title: 26px,
+  sub-title: 22px,
+  footer: 15px
+);
+
+$text-line-heights: (
+  xl: 28px,
+  lg: 28px,
+  base: 24px,
+  sm: 24px
+);
+
+$text-font-weights: (
+  semibold: 600,
+  medium: 500,
+  light: 300
+);
+
+// calendar settings
+$outer-box-rgba: rgba(241, 240, 240, 1);
+$box-border-rgba: rgba(233, 233, 233, 1);

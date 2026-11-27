@@ -1,0 +1,48 @@
+{
+  "name": "asean-hr-training-management",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build -p 3001",
+    "start": "next start -p 3001",
+    "lint": "eslint \"{src,test}/**/*.{js,ts,json,tsx,jsx}\" --fix",
+    "lint:check": "eslint \"{src,test}/**/*.{js,ts,json,tsx,jsx}\" ",
+    "format": "prettier --write \"(src|test)/**/*.(js|ts|json|tsx|jsx|css|scss)\"",
+    "format:check": "prettier --check \"(src|test)/**/*.(js|ts|json|tsx|jsx|css|scss)\"",
+    "type:check": "tsc --noEmit --skipLibCheck"
+  },
+  "dependencies": {
+    "@ant-design/nextjs-registry": "^1.0.1",
+    "@reduxjs/toolkit": "^2.2.7",
+    "@svgr/webpack": "^8.1.0",
+    "antd": "^5.20.1",
+    "axios": "^1.7.3",
+    "dayjs": "^1.11.13",
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-icons": "^5.2.1",
+    "react-redux": "^9.1.2",
+    "react-toastify": "^10.0.6",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/antd": "^1.0.0",
+    "@types/js-cookie": "^3.0.6",
+    "@types/lodash.debounce": "^4.0.9",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@typescript-eslint/eslint-plugin": "^8.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.2.1",
+    "postcss": "^8",
+    "prettier": "^3.3.3",
+    "sass": "^1.77.8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

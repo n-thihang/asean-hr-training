@@ -1,0 +1,518 @@
+[
+    {
+        "id": 1,
+        "provinceCode": 10,
+        "provinceName": "Bukidnon",
+        "GeographyId": "10"
+    },
+    {
+        "id": 2,
+        "provinceCode": 11,
+        "provinceName": "Camiguin",
+        "GeographyId": "10"
+    },
+    {
+        "id": 3,
+        "provinceCode": 12,
+        "provinceName": "Lanao Del Norte",
+        "GeographyId": "10"
+    },
+    {
+        "id": 4,
+        "provinceCode": 13,
+        "provinceName": "Misamis Occidental",
+        "GeographyId": "10"
+    },
+    {
+        "id": 5,
+        "provinceCode": 14,
+        "provinceName": "Misamis Oriental",
+        "GeographyId": "10"
+    },
+    {
+        "id": 6,
+        "provinceCode": 15,
+        "provinceName": "Compostela Valley",
+        "GeographyId": "11"
+    },
+    {
+        "id": 7,
+        "provinceCode": 16,
+        "provinceName": "Davao (Davao Del Norte)",
+        "GeographyId": "11"
+    },
+    {
+        "id": 8,
+        "provinceCode": 17,
+        "provinceName": "Davao Del Sur",
+        "GeographyId": "11"
+    },
+    {
+        "id": 9,
+        "provinceCode": 18,
+        "provinceName": "Davao Occidental",
+        "GeographyId": "11"
+    },
+    {
+        "id": 10,
+        "provinceCode": 19,
+        "provinceName": "Davao Oriental",
+        "GeographyId": "11"
+    },
+    {
+        "id": 11,
+        "provinceCode": 20,
+        "provinceName": "Cotabato (North Cot.)",
+        "GeographyId": "12"
+    },
+    {
+        "id": 12,
+        "provinceCode": 21,
+        "provinceName": "Sarangani",
+        "GeographyId": "12"
+    },
+    {
+        "id": 13,
+        "provinceCode": 22,
+        "provinceName": "South Cotabato",
+        "GeographyId": "12"
+    },
+    {
+        "id": 14,
+        "provinceCode": 23,
+        "provinceName": "Sultan Kudarat",
+        "GeographyId": "12"
+    },
+    {
+        "id": 15,
+        "provinceCode": 24,
+        "provinceName": "Agusan Del Norte",
+        "GeographyId": "13"
+    },
+    {
+        "id": 16,
+        "provinceCode": 25,
+        "provinceName": "Agusan Del Sur",
+        "GeographyId": "13"
+    },
+    {
+        "id": 17,
+        "provinceCode": 26,
+        "provinceName": "Dinagat Islands",
+        "GeographyId": "13"
+    },
+    {
+        "id": 18,
+        "provinceCode": 27,
+        "provinceName": "Surigao Del Norte",
+        "GeographyId": "13"
+    },
+    {
+        "id": 19,
+        "provinceCode": 28,
+        "provinceName": "Surigao Del Sur",
+        "GeographyId": "13"
+    },
+    {
+        "id": 20,
+        "provinceCode": 29,
+        "provinceName": "Ilocos Norte",
+        "GeographyId": "01"
+    },
+    {
+        "id": 21,
+        "provinceCode": 30,
+        "provinceName": "Ilocos Sur",
+        "GeographyId": "01"
+    },
+    {
+        "id": 22,
+        "provinceCode": 31,
+        "provinceName": "La Union",
+        "GeographyId": "01"
+    },
+    {
+        "id": 23,
+        "provinceCode": 32,
+        "provinceName": "Pangasinan",
+        "GeographyId": "01"
+    },
+    {
+        "id": 24,
+        "provinceCode": 33,
+        "provinceName": "Batanes",
+        "GeographyId": "02"
+    },
+    {
+        "id": 25,
+        "provinceCode": 34,
+        "provinceName": "Cagayan",
+        "GeographyId": "02"
+    },
+    {
+        "id": 26,
+        "provinceCode": 35,
+        "provinceName": "Isabela",
+        "GeographyId": "02"
+    },
+    {
+        "id": 27,
+        "provinceCode": 36,
+        "provinceName": "Nueva Vizcaya",
+        "GeographyId": "02"
+    },
+    {
+        "id": 28,
+        "provinceCode": 37,
+        "provinceName": "Quirino",
+        "GeographyId": "02"
+    },
+    {
+        "id": 29,
+        "provinceCode": 38,
+        "provinceName": "Aurora",
+        "GeographyId": "03"
+    },
+    {
+        "id": 30,
+        "provinceCode": 39,
+        "provinceName": "Bataan",
+        "GeographyId": "03"
+    },
+    {
+        "id": 31,
+        "provinceCode": 40,
+        "provinceName": "Bulacan",
+        "GeographyId": "03"
+    },
+    {
+        "id": 32,
+        "provinceCode": 41,
+        "provinceName": "Nueva Ecija",
+        "GeographyId": "03"
+    },
+    {
+        "id": 33,
+        "provinceCode": 42,
+        "provinceName": "Pampanga",
+        "GeographyId": "03"
+    },
+    {
+        "id": 34,
+        "provinceCode": 43,
+        "provinceName": "Tarlac",
+        "GeographyId": "03"
+    },
+    {
+        "id": 35,
+        "provinceCode": 44,
+        "provinceName": "Zambales",
+        "GeographyId": "03"
+    },
+    {
+        "id": 36,
+        "provinceCode": 45,
+        "provinceName": "Batangas",
+        "GeographyId": "4A"
+    },
+    {
+        "id": 37,
+        "provinceCode": 46,
+        "provinceName": "Cavite",
+        "GeographyId": "4A"
+    },
+    {
+        "id": 38,
+        "provinceCode": 47,
+        "provinceName": "Laguna",
+        "GeographyId": "4A"
+    },
+    {
+        "id": 39,
+        "provinceCode": 48,
+        "provinceName": "Quezon",
+        "GeographyId": "4A"
+    },
+    {
+        "id": 40,
+        "provinceCode": 49,
+        "provinceName": "Rizal",
+        "GeographyId": "4A"
+    },
+    {
+        "id": 41,
+        "provinceCode": 50,
+        "provinceName": "Marinduque",
+        "GeographyId": "4B"
+    },
+    {
+        "id": 42,
+        "provinceCode": 51,
+        "provinceName": "Occidental Mindoro",
+        "GeographyId": "4B"
+    },
+    {
+        "id": 43,
+        "provinceCode": 52,
+        "provinceName": "Oriental Mindoro",
+        "GeographyId": "4B"
+    },
+    {
+        "id": 44,
+        "provinceCode": 53,
+        "provinceName": "Palawan",
+        "GeographyId": "4B"
+    },
+    {
+        "id": 45,
+        "provinceCode": 54,
+        "provinceName": "Romblon",
+        "GeographyId": "4B"
+    },
+    {
+        "id": 46,
+        "provinceCode": 55,
+        "provinceName": "Albay",
+        "GeographyId": "05"
+    },
+    {
+        "id": 47,
+        "provinceCode": 56,
+        "provinceName": "Camarines Norte",
+        "GeographyId": "05"
+    },
+    {
+        "id": 48,
+        "provinceCode": 57,
+        "provinceName": "Camarines Sur",
+        "GeographyId": "05"
+    },
+    {
+        "id": 49,
+        "provinceCode": 58,
+        "provinceName": "Catanduanes",
+        "GeographyId": "05"
+    },
+    {
+        "id": 50,
+        "provinceCode": 59,
+        "provinceName": "Masbate",
+        "GeographyId": "05"
+    },
+    {
+        "id": 51,
+        "provinceCode": 60,
+        "provinceName": "Sorsogon",
+        "GeographyId": "05"
+    },
+    {
+        "id": 52,
+        "provinceCode": 61,
+        "provinceName": "Aklan",
+        "GeographyId": "06"
+    },
+    {
+        "id": 53,
+        "provinceCode": 62,
+        "provinceName": "Antique",
+        "GeographyId": "06"
+    },
+    {
+        "id": 54,
+        "provinceCode": 63,
+        "provinceName": "Capiz",
+        "GeographyId": "06"
+    },
+    {
+        "id": 55,
+        "provinceCode": 64,
+        "provinceName": "Guimaras",
+        "GeographyId": "06"
+    },
+    {
+        "id": 56,
+        "provinceCode": 65,
+        "provinceName": "Iloilo",
+        "GeographyId": "06"
+    },
+    {
+        "id": 57,
+        "provinceCode": 66,
+        "provinceName": "Negros Occidental",
+        "GeographyId": "06"
+    },
+    {
+        "id": 58,
+        "provinceCode": 67,
+        "provinceName": "Bohol",
+        "GeographyId": "07"
+    },
+    {
+        "id": 59,
+        "provinceCode": 68,
+        "provinceName": "Cebu",
+        "GeographyId": "07"
+    },
+    {
+        "id": 60,
+        "provinceCode": 69,
+        "provinceName": "Negros Oriental",
+        "GeographyId": "07"
+    },
+    {
+        "id": 61,
+        "provinceCode": 70,
+        "provinceName": "Siquijor",
+        "GeographyId": "07"
+    },
+    {
+        "id": 62,
+        "provinceCode": 71,
+        "provinceName": "Biliran",
+        "GeographyId": "08"
+    },
+    {
+        "id": 63,
+        "provinceCode": 72,
+        "provinceName": "Eastern Samar",
+        "GeographyId": "08"
+    },
+    {
+        "id": 64,
+        "provinceCode": 73,
+        "provinceName": "Leyte",
+        "GeographyId": "08"
+    },
+    {
+        "id": 65,
+        "provinceCode": 74,
+        "provinceName": "Northern Samar",
+        "GeographyId": "08"
+    },
+    {
+        "id": 66,
+        "provinceCode": 75,
+        "provinceName": "Samar (Western Samar)",
+        "GeographyId": "08"
+    },
+    {
+        "id": 67,
+        "provinceCode": 76,
+        "provinceName": "Southern Leyte",
+        "GeographyId": "08"
+    },
+    {
+        "id": 68,
+        "provinceCode": 77,
+        "provinceName": "Zamboanga Del Norte",
+        "GeographyId": "09"
+    },
+    {
+        "id": 69,
+        "provinceCode": 78,
+        "provinceName": "Zamboanga Del Sur",
+        "GeographyId": "09"
+    },
+    {
+        "id": 70,
+        "provinceCode": 79,
+        "provinceName": "Zamboanga Sibugay",
+        "GeographyId": "09"
+    },
+    {
+        "id": 71,
+        "provinceCode": 80,
+        "provinceName": "Basilan",
+        "GeographyId": "BARMM"
+    },
+    {
+        "id": 72,
+        "provinceCode": 81,
+        "provinceName": "Lanao Del Sur",
+        "GeographyId": "BARMM"
+    },
+    {
+        "id": 73,
+        "provinceCode": 82,
+        "provinceName": "Maguindanao",
+        "GeographyId": "BARMM"
+    },
+    {
+        "id": 74,
+        "provinceCode": 83,
+        "provinceName": "Sulu",
+        "GeographyId": "BARMM"
+    },
+    {
+        "id": 75,
+        "provinceCode": 84,
+        "provinceName": "Tawi-tawi",
+        "GeographyId": "BARMM"
+    },
+    {
+        "id": 76,
+        "provinceCode": 85,
+        "provinceName": "Abra",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 77,
+        "provinceCode": 86,
+        "provinceName": "Apayao",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 78,
+        "provinceCode": 87,
+        "provinceName": "Benguet",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 79,
+        "provinceCode": 88,
+        "provinceName": "Ifugao",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 80,
+        "provinceCode": 89,
+        "provinceName": "Kalinga",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 81,
+        "provinceCode": 90,
+        "provinceName": "Mountain Province",
+        "GeographyId": "CAR"
+    },
+    {
+        "id": 82,
+        "provinceCode": 91,
+        "provinceName": "National Capital Region - Fourth District",
+        "GeographyId": "NCR"
+    },
+    {
+        "id": 83,
+        "provinceCode": 92,
+        "provinceName": "National Capital Region - Manila",
+        "GeographyId": "NCR"
+    },
+    {
+        "id": 84,
+        "provinceCode": 93,
+        "provinceName": "National Capital Region - Second District",
+        "GeographyId": "NCR"
+    },
+    {
+        "id": 85,
+        "provinceCode": 94,
+        "provinceName": "National Capital Region - Third District",
+        "GeographyId": "NCR"
+    },
+    {
+        "id": 86,
+        "provinceCode": 95,
+        "provinceName": "Taguig - Pateros",
+        "GeographyId": "NCR"
+    }
+]

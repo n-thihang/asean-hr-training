@@ -1,0 +1,16 @@
+root = true
+
+[*]
+end_of_line = auto
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+charset = utf-8
+max_line_length = 120
+
+[*.{js,jsx,ts,tsx}]
+quote_type = double
+jsx_quote_type = single
+trailing_comma = all
+semi = true

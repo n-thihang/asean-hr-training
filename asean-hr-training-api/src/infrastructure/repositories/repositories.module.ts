@@ -1,0 +1,98 @@
+import { TypeOrmConfigModule } from '@infrastructure/config/typeorm/typeorm.module';
+import { Module } from '@nestjs/common';
+import {
+  AppliedJobRepository,
+  BlacklistTokenRepository,
+  BranchRepository,
+  CityRepository,
+  CurrencyRepository,
+  DistrictRepository,
+  HashTagRepository,
+  IndustryRepository,
+  JobRepository,
+  JobTemplateRepository,
+  JobInformationRepository,
+  OtpRepository,
+  OutboxRepository,
+  PermissionRepository,
+  RoleRepository,
+  UnitOfWork,
+  UserAccountRepository,
+  UserLoginDataRepository,
+  UserTokenRepository,
+  NewsRepository,
+  CurriculumVitaRepository,
+} from '.';
+import { StorageModule } from './local-storage.service';
+import { HowToRepository } from './how-to.repository';
+import { SocialMediaRepository } from './social-media.repository';
+import { NewsInteractionRepository } from './news-interaction.repository';
+import { CountryCurrencyRepository } from './country-currency.repository';
+import { CompanyRepository } from './company.repository';
+import { StateRepository } from './state.repository';
+import { CountryRepository } from './country.repository';
+
+@Module({
+  imports: [StorageModule, TypeOrmConfigModule],
+  providers: [
+    BlacklistTokenRepository,
+    JobTemplateRepository,
+    JobInformationRepository,
+    BranchRepository,
+    AppliedJobRepository,
+    OtpRepository,
+    PermissionRepository,
+    RoleRepository,
+    OutboxRepository,
+    UserAccountRepository,
+    UserLoginDataRepository,
+    UserTokenRepository,
+    UnitOfWork,
+    NewsRepository,
+    NewsInteractionRepository,
+    IndustryRepository,
+    SocialMediaRepository,
+    CurrencyRepository,
+    JobRepository,
+    CountryCurrencyRepository,
+    HowToRepository,
+    CompanyRepository,
+    CityRepository,
+    DistrictRepository,
+    HashTagRepository,
+    StateRepository,
+    CountryRepository,
+    CurriculumVitaRepository,
+  ],
+  exports: [
+    BlacklistTokenRepository,
+    JobTemplateRepository,
+    JobInformationRepository,
+    BranchRepository,
+    AppliedJobRepository,
+    OtpRepository,
+    PermissionRepository,
+    RoleRepository,
+    OutboxRepository,
+    UserAccountRepository,
+    UserLoginDataRepository,
+    UserTokenRepository,
+    UnitOfWork,
+    NewsRepository,
+    NewsInteractionRepository,
+    IndustryRepository,
+    CurrencyRepository,
+    HowToRepository,
+    SocialMediaRepository,
+    JobRepository,
+    CountryCurrencyRepository,
+    CompanyRepository,
+    CityRepository,
+    DistrictRepository,
+    HashTagRepository,
+    StateRepository,
+    CountryRepository,
+    CurriculumVitaRepository,
+  ],
+})
+export class RepositoriesModule {}

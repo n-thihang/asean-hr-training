@@ -1,0 +1,59 @@
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+body {
+  margin: 0 auto;
+  padding: 0;
+  font-family: "YakuHanJP", sans-serif;
+  max-width: 1920px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  scroll-behavior: smooth;
+  background-color: $white;
+  .dark & {
+    background-color: $black98;
+  }
+  
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-scroll-behavior: smooth;
+  -moz-scroll-behavior: smooth;
+  -ms-scroll-behavior: smooth;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+  background-color: transparent;
+  outline: none;
+}
+
+section:focus-visible {
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+}

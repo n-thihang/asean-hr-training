@@ -1,0 +1,43 @@
+stages:
+  - eslint
+  - format
+  - type_check
+  - build
+  - deploy
+
+eslint:
+  stage: eslint
+  script:
+    - echo "Running ESLint..."
+    - npm run lint:check
+    - echo "ESLint check completed successfully"
+
+format:
+  stage: format
+  script:
+    - echo "Running code formatting check..."
+    - npm run format:check
+    - echo "Code formatting check completed successfully"
+
+type_check:
+  stage: type_check
+  script:
+    - echo "Running TypeScript type checking..."
+    - npm run ts
+    - echo "TypeScript type checking completed successfully"
+
+build:
+  stage: build
+  script:
+    - echo "Running build process..."
+    - npm run build
+    - echo "Build completed successfully"
+  
+deploy:
+  stage: deploy
+  script:
+    - echo "Running deploy process..."
+    - bash deploy/deploy.sh
+    - echo "Deploy completed successfully"
+  only:
+    - develop

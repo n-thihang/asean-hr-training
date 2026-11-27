@@ -1,0 +1,56 @@
+@import "../../styles/globals.scss";
+
+.top-header {
+  background: $bg-light-rgba;
+  display: flex;
+  justify-content: space-between;
+  color: #9CA3AF;
+  font-size: map-get($map: $text-sizes, $key: lg);
+  font-weight: map-get($map: $text-font-weights, $key: light);
+  line-height: map-get($map: $text-line-heights, $key: lg);
+
+  &.lg {
+    padding: 16 20px;
+  }
+
+  &.md, &.sm, &.xs, &.small-outer {
+    padding: 16 10px;
+  }
+  .user {
+    height: 77px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+    .hello-user {
+      color: $font-rgba;
+      font-size: 32px;
+      font-family: $text-font-semibold;
+    }
+  }
+
+  .CollapseButton:hover {
+    margin: 0.5rem;
+  }
+}
+.breadcrumb {
+  display: flex !important;
+
+  ol {
+    gap: 5px !important;
+    display: flex !important;
+    align-items: center;
+
+    span {
+      display: flex;
+      align-items: center;
+
+      a {
+        gap: 5px !important;
+        display: flex !important;
+        align-items: center;
+      }
+    }
+  }
+
+}

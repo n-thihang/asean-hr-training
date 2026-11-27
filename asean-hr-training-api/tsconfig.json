@@ -1,0 +1,33 @@
+{
+	"compilerOptions": {
+		"module": "commonjs",
+		"declaration": true,
+		"removeComments": true,
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
+		"allowSyntheticDefaultImports": true,
+		"target": "es2017",
+		"sourceMap": true,
+		"outDir": "./dist",
+		"baseUrl": "./",
+		"paths": {
+			"@database/*": [
+				"src/database/*"
+			],
+			"@infrastructure/*": [
+				"src/infrastructure/*"
+			],
+			"@domain/*": [
+				"src/domain/*"
+			],
+			"@usercases/*": [
+				"src/usercases/*"
+			],
+			"@presentations/*":[
+				"src/presentations/*"
+			]
+		},
+		"incremental": true,
+		"skipLibCheck": true
+	}
+}

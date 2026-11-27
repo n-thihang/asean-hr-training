@@ -1,0 +1,89 @@
+@media only screen and (min-width: 1023px) {
+  .banner-top-page {
+    .custom-image {
+      object-fit: cover;
+      object-position: 50%;
+      background-color: lightgray;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1023px) {
+  .banner-nd {
+    display: flex;
+    flex-direction: row;
+
+    .form-search {
+      width: 50%;
+
+      .dd-wp {
+        display: block;
+
+        .dd-select-area {
+          flex: none;
+        }
+
+        .dd-select-job {
+          flex: none;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 639px) {
+  .dd-wp {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .banner-list-search {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (max-height: 720px) and (max-width: 639px) {
+  .banner-search {
+    margin-top: 10%;
+  }
+}
+
+@media only screen and (max-height: 800px) and (max-width: 992px) {
+  .banner-search-contries {
+    top: 42%;
+
+    .img-map {
+      display: none;
+    }
+  }
+}
+
+@media only screen and (max-height: 667px) and (max-width: 639px) {
+  .img-map {
+    display: none;
+  }
+
+  .banner-search {
+    margin-top: -5%;
+  }
+}
+
+@media only screen and (max-width: 375px) {
+  .img-map img {
+    width: 100%;
+  }
+
+  .banner-search {
+    top: 50%;
+  }
+  .banner-top-page {
+    object-position: -1080.915px 0.358px;
+    object-fit: none;
+    width: 512%;
+    height: 240px;
+  }
+}

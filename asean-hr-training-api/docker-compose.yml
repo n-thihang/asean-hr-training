@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      target: production
+      dockerfile: Dockerfile
+    ports:
+      - '2000:3000'
+    networks:
+      - asean-hr-api
+    env_file:
+      - .env
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+
+volumes:
+  app:
+    driver: local
+
+networks:
+  asean-hr-api:
+    external: true
+

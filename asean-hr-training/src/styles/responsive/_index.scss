@@ -1,0 +1,40 @@
+.pd-content {
+  padding: 60px 0;
+}
+
+.pd-header {
+  padding: 1rem 0;
+}
+
+@media only screen and (max-width: 1600px) {
+  .pd-content {
+    padding: 60px 3rem;
+  }
+  .pd-header {
+    padding: 1rem 3rem;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .pd-content {
+    padding: 60px 2rem;
+  }
+  .pd-header {
+    padding: 1rem 2rem;
+  }
+}
+
+@media only screen and (max-width: 640px) {
+  .pd-content {
+    padding: 40px 1rem;
+  }
+  .pd-header {
+    padding: 1rem;
+  }
+}
+
+@media only screen and (max-width: 1600px) {
+  .container {
+    max-width: unset;
+  }
+}

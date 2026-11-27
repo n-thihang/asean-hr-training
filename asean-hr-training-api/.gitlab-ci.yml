@@ -1,0 +1,55 @@
+stages:
+  - eslint
+  - format
+  - type_check
+  - build
+  - deploy
+
+before_script:
+  - echo "This is a before_script that runs before all jobs."
+  - npm install --legacy-peer-deps
+
+eslint:
+  stage: eslint
+  script:
+    - echo "Running ESLint..."
+    - npm run lint:check
+    - echo "ESLint check completed successfully"
+
+format:
+  stage: format
+  script:
+    - echo "Running code formatting check..."
+    - npm run format:check
+    - echo "Code formatting check completed successfully"
+
+type_check:
+  stage: type_check
+  script:
+    - echo "Running TypeScript type checking..."
+    - npm run type:check
+    - echo "TypeScript type checking completed successfully"
+
+build:
+  stage: build
+  script:
+    - echo "Running build process..."
+    - npm run build
+    - echo "Build completed successfully"
+  
+deploy:
+  stage: deploy
+  script:
+    - echo "Navigating to the project directory..."
+    - cd /home/asean_hr_training/asean-hr-training-api || { echo "Failed to navigate to project directory"; exit 1; }
+    - echo "Pulling the latest code from the 'dev' branch..."
+    - git pull origin develop || { echo "Failed to pull code from 'dev' branch"; exit 1; }
+    - echo "Building the Docker containers..."
+    - docker-compose build || { echo "Failed to build Docker containers"; exit 1; }
+    - echo "Deploying the updated containers..."
+    - docker-compose up -d || { echo "Failed to deploy Docker containers"; exit 1; }
+    - echo "The application has been successfully deployed!"
+    # Pseudo-code for notifications
+    # - notify "Deployment to production successful" || { echo "Failed to send notification"; exit 1; }
+  only:
+    - develop

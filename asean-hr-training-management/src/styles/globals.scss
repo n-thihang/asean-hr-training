@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "variables";
+@import "table";
+@import "pagination";
+@import "select";
+@import "otp";
+@import "scrollbar";
+@import "radio";
+
+:root {
+  --foreground-rgba: #{$foreground-rgba};
+  --background-start-rgba: #{$background-start-rgba};
+  --background-end-rgba: #{$background-end-rgba};
+  --bg-light-rgba: #{$bg-light-rgba};
+  --bg-hover-rgba: #{$bg-hover-rgba};
+
+  --text-font-thin: #{$text-font-thin};
+  --text-font-extralight: #{$text-font-extralight};
+  --text-font-light: #{$text-font-light};
+  --text-font-regular: #{$text-font-regular};
+  --text-font-medium: #{$text-font-medium};
+  --text-font-semibold: #{$text-font-semibold};
+  --text-font-bold: #{$text-font-bold};
+  --text-font-extrabold: #{$text-font-extrabold};
+  --text-font-black: #{$text-font-black};
+  --font-rgba: #{$font-rgba};
+  --font-hover-rgba: #{$font-hover-rgba};
+}
+
+* {
+  font-family: $text-font-regular;
+}
+
+body {
+  color: var(--font-rgba);
+  background: var(--bg-light-rgba);
+}
+
+::selection {
+  color: var(--font-hover-rgba);
+  background: var(--bg-hover-rgba);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+    --bg-light: #0440de;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+a {
+  color: currentColor !important;
+}
+
+.wp-padding{
+  padding: 16px 30px 16px 25px;
+}
+
+.ant-form-item{
+  margin-bottom: 0 !important
+}

@@ -1,0 +1,23 @@
+@media only screen and (max-width: 639px) {
+  .img-company-detail {
+    width: 65%;
+    height: auto;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .info-company {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .info-company-logo {
+      width: 65%;
+    }
+  }
+}
+
+@media only screen and (max-width: 375px) {
+  .img-company-detail {
+    width: 100%;
+  }
+}

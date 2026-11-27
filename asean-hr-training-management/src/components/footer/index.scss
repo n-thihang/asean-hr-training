@@ -1,0 +1,30 @@
+@import "../../styles/globals.scss";
+
+footer {
+  display: flex !important;
+  justify-content: space-between;
+  // font-size: map-get($text-sizes, footer) !important;
+  background-color: $bg-light-rgba !important;
+  color: $font-footer-rgba !important;
+  padding: 22px 40px !important;
+  
+  &.md, &.sm, &.small-outer, &.xs {
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: center;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+  
+  &.md {
+    font-size: 12px !important;
+  }
+
+  &.small-outer {
+    font-size: 10px !important;
+  }
+}

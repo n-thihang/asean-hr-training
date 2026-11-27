@@ -1,0 +1,16 @@
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="job" clip-path="url(#clip0_138_721)">
+<g id="task-list--task-list-work">
+<path id="Vector" d="M15.067 16.5714C15.067 16.9124 14.9315 17.2395 14.6904 17.4805C14.4492 17.7216 14.1223 17.8571 13.7813 17.8571H2.20979C1.86879 17.8571 1.54177 17.7216 1.30065 17.4805C1.05953 17.2395 0.924072 16.9124 0.924072 16.5714V2.42854C0.924072 2.08754 1.05953 1.76052 1.30065 1.5194C1.54177 1.27828 1.86879 1.14282 2.20979 1.14282H9.39152C9.7325 1.14282 10.0595 1.27828 10.3006 1.5194L14.6904 5.90911C14.9315 6.15022 15.067 6.47725 15.067 6.81823V16.5714Z" stroke="currentColor" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M8.71362 8.69641H11.9279" stroke="currentColor" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M8.71362 13.1562H11.9279" stroke="currentColor" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M3.7417 13.0834L4.81899 14.1606L6.61446 11.647" stroke="currentColor" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" d="M3.7417 8.5432L4.81899 9.62049L6.61446 7.10681" stroke="currentColor" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_138_721">
+<rect width="18" height="18" fill="white" transform="translate(0 0.5)"/>
+</clipPath>
+</defs>
+</svg>
